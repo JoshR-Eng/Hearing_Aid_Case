@@ -151,6 +151,15 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DQLKTTOM
 
+[ProjectVariant1]
+UniqueId=8a67504e-aabc-4b2f-9953-b00f44408bd8
+Description=Production_3WireNTC
+AllowFabrication=0
+ParameterCount=0
+VariationCount=1
+Variation1=Designator=R?|UniqueId=\WLFBVUJJ|Kind=1|AlternatePart=
+ParamVariationCount=0
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
