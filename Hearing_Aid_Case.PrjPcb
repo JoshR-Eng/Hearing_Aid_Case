@@ -169,6 +169,23 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=SVQVALXH
 
+[Document8]
+DocumentPath=R2_Debug_EVB.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=JJUTIAIV
+
 [ProjectVariant1]
 UniqueId=8a67504e-aabc-4b2f-9953-b00f44408bd8
 Description=Production_3WireNTC
